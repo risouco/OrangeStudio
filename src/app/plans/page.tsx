@@ -44,7 +44,7 @@ export default function PlansPage() {
 
       <section id="plans" className="section px-6 bg-[rgba(201,104,60,0.03)]">
         <div className="max-w-5xl mx-auto">
-          <div className="grid md:grid-cols-3 gap-6 md:gap-8 md:items-stretch">
+          <div className="grid md:grid-cols-2 gap-6 md:gap-8 md:items-stretch md:max-w-2xl md:mx-auto">
             {CARDS.map((c, i) => (
               <Reveal key={c.targetId} delay={i * 80}>
                 <SmoothAnchor
