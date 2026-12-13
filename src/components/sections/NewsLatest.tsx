@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Reveal from "@/components/ui/Reveal";
-import { getNews } from "@/lib/notion";
+import { getNews } from "@/lib/sheets";
 
 function formatDate(iso: string | null): string {
   if (!iso) return "";

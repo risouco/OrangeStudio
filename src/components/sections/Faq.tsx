@@ -1,7 +1,7 @@
 import Reveal from "@/components/ui/Reveal";
 import SectionHeader from "@/components/ui/SectionHeader";
 import FaqList from "@/components/sections/FaqList";
-import { getFaqs } from "@/lib/notion";
+import { getFaqs } from "@/lib/sheets";
 
 export default async function Faq() {
   const faqs = await getFaqs();

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import PageTitle from "@/components/ui/PageTitle";
 import WorksGallery, { type WorkItem } from "@/components/sections/WorksGallery";
-import { getWorks } from "@/lib/notion";
+import { getWorks } from "@/lib/sheets";
 import { extractYouTubeId, fetchYouTubeTitle } from "@/lib/youtube";
 
 export const metadata: Metadata = {

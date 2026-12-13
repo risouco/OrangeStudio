@@ -1,7 +1,7 @@
 import { Tweet } from "react-tweet";
 import Reveal from "@/components/ui/Reveal";
 import SectionHeader from "@/components/ui/SectionHeader";
-import { getNews } from "@/lib/notion";
+import { getNews } from "@/lib/sheets";
 
 function fmtDate(d: string | null): string {
   if (!d) return "";

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "faq-1",
+    "question": "納期はどのくらいですか？",
+    "answer": "基本納期は10日です。",
+    "category": "納期",
+    "order": 1,
+    "published": true
+  },
+  {
+    "id": "faq-2",
+    "question": "修正は何回までできますか？",
+    "answer": "修正回数に制限はありません。納得いただける仕上がりまで対応します。",
+    "category": "制作",
+    "order": 2,
+    "published": true
+  },
+  {
+    "id": "faq-3",
+    "question": "支払い方法は何が使えますか？",
+    "answer": "現在は銀行振込のみ対応しております。",
+    "category": "支払い",
+    "order": 3,
+    "published": true
+  },
+  {
+    "id": "faq-4",
+    "question": "誰がMixを担当しますか？",
+    "answer": "ご依頼内容に合わせて、運営側で最適なエンジニアをアサインします。",
+    "category": "制作",
+    "order": 4,
+    "published": false
+  },
+  {
+    "id": "faq-5",
+    "question": "ハモリ作成も含まれますか？",
+    "answer": "基本料金にハモリ作成・補正が含まれます。追加料金は発生しません。",
+    "category": "制作",
+    "order": 5,
+    "published": true
+  },
+  {
+    "id": "faq-6",
+    "question": "依頼前に相談だけでも可能ですか？",
+    "answer": "可能です。お問い合わせ窓口からお気軽にご連絡ください。",
+    "category": "その他",
+    "order": 6,
+    "published": true
+  },
+  {
+    "id": "faq-7",
+    "question": "納期短縮はできますか？",
+    "answer": "オプション料金で対応可能です。3日／5日／7日納品プランをご用意しています。",
+    "category": "納期",
+    "order": 7,
+    "published": true
+  },
+  {
+    "id": "faq-8",
+    "question": "1年前の音源を紛失してしまいました…",
+    "answer": "半永久的に保管しておりますので、お気軽にお声掛けください！",
+    "category": "制作",
+    "order": 8,
+    "published": true
+  }
+]
