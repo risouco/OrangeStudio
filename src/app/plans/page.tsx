@@ -19,12 +19,6 @@ type PlanCard = {
 
 const CARDS: PlanCard[] = [
   {
-    targetId: "coupon",
-    name: "回数券",
-    price: "3回 / 5回 / 10回",
-    lead: "複数本まとめてご依頼される方向けのパックです。",
-  },
-  {
     targetId: "basic",
     name: "基本フルコーラスMix",
     price: "¥18,000 / 曲",
@@ -229,66 +223,11 @@ export default function PlansPage() {
             </article>
           </Reveal>
 
-          {/* 回数券 */}
-          <Reveal>
-            <article id="coupon" className="scroll-mt-24">
-              <p className="text-xs tracking-[0.4em] uppercase text-[color:var(--accent)] mb-4">
-                Plan 02
-              </p>
-              <h2 className="text-2xl font-normal tracking-wide mb-8">
-                回数券
-              </h2>
-
-              <p className="text-sm text-[color:var(--sub)] leading-[1.9] mb-10">
-                複数本まとめてご依頼される方向けのパックです。本数とご利用ペースに合わせて、3つの階層からお選びいただけます。
-              </p>
-
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
-                <div className="border border-[rgba(26,26,26,0.08)] p-5">
-                  <p className="text-xs tracking-[0.3em] text-[color:var(--accent)] mb-3">
-                    LIGHT
-                  </p>
-                  <p className="text-base font-normal mb-1">3回</p>
-                  <p className="text-lg font-light text-[color:var(--accent)] mb-2">
-                    ¥42,000
-                  </p>
-                  <p className="text-[11px] text-[color:var(--sub)]">
-                    有効期限 4ヶ月
-                  </p>
-                </div>
-                <div className="border border-[rgba(26,26,26,0.08)] p-5">
-                  <p className="text-xs tracking-[0.3em] text-[color:var(--accent)] mb-3">
-                    MID
-                  </p>
-                  <p className="text-base font-normal mb-1">5回</p>
-                  <p className="text-lg font-light text-[color:var(--accent)] mb-2">
-                    ¥67,500
-                  </p>
-                  <p className="text-[11px] text-[color:var(--sub)]">
-                    有効期限 8ヶ月
-                  </p>
-                </div>
-                <div className="border border-[rgba(26,26,26,0.08)] p-5">
-                  <p className="text-xs tracking-[0.3em] text-[color:var(--accent)] mb-3">
-                    DEEP
-                  </p>
-                  <p className="text-base font-normal mb-1">10回</p>
-                  <p className="text-lg font-light text-[color:var(--accent)] mb-2">
-                    ¥130,000
-                  </p>
-                  <p className="text-[11px] text-[color:var(--sub)]">
-                    有効期限 12ヶ月
-                  </p>
-                </div>
-              </div>
-            </article>
-          </Reveal>
-
           {/* Inst制作 */}
           <Reveal>
             <article id="inst" className="scroll-mt-24">
               <p className="text-xs tracking-[0.4em] uppercase text-[color:var(--accent)] mb-4">
-                Plan 03
+                Plan 02
               </p>
               <h2 className="text-2xl font-normal tracking-wide mb-8">
                 Inst制作
@@ -380,25 +319,6 @@ export default function PlansPage() {
               </div>
               <p className="text-[11px] text-[color:var(--sub)] leading-[1.7] mt-3">
                 ※ 制作実績は Works ページで「Inst制作」に絞ってご確認いただけます。
-              </p>
-            </article>
-          </Reveal>
-
-          {/* shortMixセット */}
-          <Reveal>
-            <article id="short" className="scroll-mt-24">
-              <p className="text-xs tracking-[0.4em] uppercase text-[color:var(--accent)] mb-4">
-                Plan 04
-              </p>
-              <h2 className="text-2xl font-normal tracking-wide mb-8">
-                shortMixセット
-                <span className="ml-3 text-[10px] tracking-[0.3em] text-[color:var(--sub)] align-middle">
-                  COMING SOON
-                </span>
-              </h2>
-
-              <p className="text-sm text-[color:var(--sub)] leading-[1.9]">
-                ショート尺の楽曲をまとめてご依頼いただけるセットを準備中です。詳細が決まり次第、こちらでお知らせします。
               </p>
             </article>
           </Reveal>
